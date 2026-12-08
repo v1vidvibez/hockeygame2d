@@ -41,8 +41,3 @@ public enum BuildingType
     MissleSilo,
     Fort
 }
-
-public class Types
-{
-    
-}
