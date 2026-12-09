@@ -42,7 +42,3 @@ public enum BuildingType
     Fort
 }
 
-public class Types
-{
-    
-}
