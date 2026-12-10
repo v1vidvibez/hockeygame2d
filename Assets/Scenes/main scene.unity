@@ -515461,9 +515461,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55d241881be6c8844a43d22ae43652ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraDragZoom
-  zoomSpeed: 75
+  zoomSpeed: 1
   minZoom: 4
   maxZoom: 20
+  targetAspect: 1.7777778
 --- !u!1 &519559240
 GameObject:
   m_ObjectHideFlags: 0
