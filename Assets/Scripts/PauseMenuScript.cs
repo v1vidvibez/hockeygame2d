@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PauseMenuScript : MonoBehaviour
 {
@@ -21,6 +22,6 @@ public class PauseMenuScript : MonoBehaviour
 
     public void MainMenuButton()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("0");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
     }
 }
